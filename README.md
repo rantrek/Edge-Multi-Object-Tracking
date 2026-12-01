@@ -47,6 +47,7 @@ With [uv](https://docs.astral.sh/uv/):
 ```
 uv venv or uv venv your-custom-env-name
 uv pip install -r requirements.txt
+```
 
 ## Techniques
 
